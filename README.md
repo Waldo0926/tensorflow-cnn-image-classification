@@ -2,6 +2,7 @@
 
 [![Type](https://img.shields.io/badge/Type-Machine_Learning-2563eb?style=for-the-badge)](#)
 [![Tech](https://img.shields.io/badge/Tech-TensorFlow_%2F_Keras-7c3aed?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-MIT-16a34a?style=for-the-badge)](LICENSE)
 
 
 **English** · [中文](README.zh-CN.md)
@@ -207,6 +208,7 @@ Main controls:
 ```text
 .
 ├── .github/workflows/quality.yml
+├── LICENSE
 ├── README.md
 ├── README.zh-CN.md
 ├── requirements.txt
@@ -267,3 +269,7 @@ More detail: [`docs/ORIGINAL_WORK.md`](docs/ORIGINAL_WORK.md).
 ## Author
 
 **Shuoxun Wen (Waldo)**, Computer Science student at Monash University.
+
+## License
+
+MIT License. See [`LICENSE`](LICENSE).
